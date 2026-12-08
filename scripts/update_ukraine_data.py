@@ -43,6 +43,8 @@ NAME_RE = re.compile(r"^(\d+)\s*month_(\d{4})_(country_goods|goods_country)\.xls
 ANALYSIS = [
     "scripts/fetch_ukraine_taiwan_8507.py",
     "scripts/fetch_ukraine_hs8507_all_countries.py",
+    "scripts/chart_ukraine_hs8507.py",
+    "scripts/chart_taiwan_ukraine_growth.py",
 ]
 
 
