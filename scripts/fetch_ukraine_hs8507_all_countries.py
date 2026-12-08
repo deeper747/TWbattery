@@ -237,7 +237,8 @@ TOP_N = 10   # show top N countries per year
 def make_stacked_bar(piv, unit_label, filename, ylabel, title):
     # Pick top N countries from the most recent full year of this metric
     years = sorted(piv.columns)
-    last_full_year = max(y for y in years if y < 2026)
+    full_years = set(df_all.loc[df_all["Months"] == 12, "Year"])
+    last_full_year = max(y for y in years if y in full_years)
     featured = (
         piv[last_full_year]
         .sort_values(ascending=False)
